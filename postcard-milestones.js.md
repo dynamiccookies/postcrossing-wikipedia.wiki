@@ -1,4 +1,4 @@
-## How to Use [Postcrossing-Milestones.js](Postcrossing-Milestones.js)
+## How to Use [Postcrossing-Milestones.js](https://github.com/dynamiccookies/postcrossing-wikipedia/blob/main/postcard-milestones.js)
 
 This script shouldn't need to be used again, unless there is a mass change needed for the entire Postcrossing Milestones table. 
 
