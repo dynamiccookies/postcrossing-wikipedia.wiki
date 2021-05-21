@@ -1,4 +1,4 @@
-## How to Use [Users-Distribution.js](Users-Distribution.js)
+## How to Use [Users-Distribution.js](https://github.com/dynamiccookies/postcrossing-wikipedia/blob/main/users-distribution.js)
 
 This script queries every single row on the [Countries and territories in Postcrossing](https://www.postcrossing.com/explore/countries) webpage. It then automatically sorts the data and builds the code for two tables representing the countries with the most users and the most sent postcards respectively.
 
