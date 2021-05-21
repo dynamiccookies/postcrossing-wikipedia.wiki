@@ -50,7 +50,7 @@ This script queries every single row on the [Countries and territories in Postcr
 
 5. Press Enter and the script should run and successfully return the results
 
-6. Select all of the text returned, starting with ```==Users distribution==``` and ending with the last ```|}``` and copy it
+6. The results should already be copied to your clipboard, but if they're not, select all of the text returned, starting with ```==Users distribution==``` and ending with the last ```|}``` and copy it
 
 7. Now navigate to the [Postcrossing Wikipedia page's Users distribution edit page](https://en.wikipedia.org/w/index.php?title=Postcrossing&action=edit&section=2)
 
